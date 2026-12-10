@@ -15,7 +15,7 @@ Our consulting project helps Capital Bikeshare management anticipate hourly rent
 
 Choose the hour, month, day of week, public holiday status, temperature, humidity and weather. Working-day status is calculated automatically: Monday through Friday, excluding public holidays.
 
-The app displays historical monthly temperature and humidity ranges and weather frequencies. These are historical observations, not physical limits. Warnings identify unusual inputs; individual ranges do not guarantee that a combination has been observed before. The Fahrenheit conversion is an estimate that needs verification.
+The app displays historical monthly temperature and humidity ranges and weather frequencies. These are historical observations, not physical limits. Warnings identify unusual inputs; individual ranges do not guarantee that a combination has been observed before. The Fahrenheit conversion is an estimate.
 
 The predicted hourly rentals represent estimated rental starts across the system, not the number of bikes simultaneously in use or the inventory required at a particular station. Use higher forecasts to prioritize availability and redistribution planning, alongside station-level information.
 
