@@ -29,7 +29,6 @@ The proposed pilot changes only the single-ride unlock fee; membership prices an
 
 | Forecast rentals per hour | Demand level | Proposed unlock fee |
 |---|---|---:|
-| Below 100 | Low | $0.50 |
 | 100 to below 300 | Normal | $1.00 |
 | 300 to below 500 | High | $1.25 |
 | 500 or more | Peak | $1.50 |
